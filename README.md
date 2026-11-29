@@ -1,2 +1,2 @@
 # NathaWiki
-A little wikiof Natha's memories
+A little wiki of Natha's memories
